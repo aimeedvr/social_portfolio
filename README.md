@@ -8,7 +8,7 @@
 ---
 
 ## 1. The Brief
-*THIS IS A PLAY ABOUT GOD* (directed by Rachel Johns) premiered at the 2026 District Fringe Festival in Washington, D.C.—a crowded festival environment where dozens of shows compete for the same local audiences and press attention. With zero existing following and no dedicated marketing agency, I built `@thisisaplayaboutgod` from scratch to give the show an unmistakable visual identity, turn casual scrollers into ticket buyers, and earn local media coverage.
+*THIS IS A PLAY ABOUT GOD* (directed by Rachel Johns) premiered at the 2026 District Fringe Festival in Washington, D.C., a crowded festival environment where dozens of shows compete for the same local audiences and press attention. With zero existing following and no dedicated marketing agency, I built `@thisisaplayaboutgod` from scratch to give the show an unmistakable visual identity, turn casual scrollers into ticket buyers, and earn local media coverage.
 
 **Goals:**
 * Establish a cohesive, phone-first visual identity that stood out in a noisy festival feed.
@@ -20,8 +20,8 @@
 ## 2. Strategy & Visual Identity
 Instead of posting generic "come see our play" flyers, I treated the Instagram account like an editorial brand:
 
-* **Visual System:** Extracted a tight color palette and font system directly from the show poster so every carousel, graphic, and merch drop felt instantly recognizable on a phone screen.
-* **Editorial Formats:** Mixed high-contrast informational graphics (dates, ticket links, press pull-quotes) with culture-native storytelling formats designed for Gen Z and millennial theatregoers—including character vision boards, mock lockers, fake Letterboxd/text reviews, and "2:00 AM Google searches."
+* **Visual System:** Extracted a tight color palette and font system directly from the show poster so every carousel and graphic felt instantly recognizable on a phone screen.
+* **Editorial Formats:** Mixed high-contrast informational graphics (dates, ticket links, press pull-quotes) with culture-native storytelling formats designed for Gen Z and millennial theatregoers, including character vision boards, mock lockers, fake Letterboxd/text reviews, and "2:00 AM Google searches."
 * **Multi-Channel Funnel:** Connected the Instagram bio and story links directly to the festival ticketing page, a custom Bonfire merch store (`https://www.bonfire.com/store/this-is-a-play-about-god/`), and the production's fundraising campaign.
 
 ---
@@ -32,7 +32,7 @@ Instead of posting generic "come see our play" flyers, I treated the Instagram a
 ![City Cast DC Critic Recommendation](images/city-cast-dc-quote.png)
 * **Format:** High-contrast static graphic
 * **The Hook:** Turned a local critic recommendation into a single-glance, shareable social proof card built for mobile feeds.
-* **Why it worked:** Clear visual hierarchy—one bold takeaway, source attribution, no clutter—designed so followers could repost it straight to Stories.
+* **Why it worked:** Clear visual hierarchy—one bold takeaway, source attribution, no clutter, designed so followers could repost it straight to Stories.
 
 ### Asset 2: Ticket Urgency & Run-Countdown Graphic
 ![Ticket Urgency Countdown](images/ticket-countdown.png)
@@ -60,7 +60,7 @@ Alongside social, I drafted and distributed the production's press release and m
 ---
 
 ## 5. Results & Takeaways
-* **Sold-Out Run:** Converted social awareness and press momentum into a sold-out run at the District Fringe Festival.
+* **Sold-Out Run:** Converted social awareness and press momentum into a sold-out run at the District Fringe Festival. This was the only show of the festival to sell out its run.
 * **Earned Press:** Secured a *City Cast DC* critic recommendation as an independent, self-produced show.
 * **Full-Stack Execution:** Managed branding, copywriting, graphics, social scheduling, press outreach, and merch coordination alongside producing the show itself.
 
