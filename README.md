@@ -89,6 +89,6 @@ Alongside social, I drafted and distributed the production's press release and m
 
 ## 6. Links
 * **Instagram:** [@thisisaplayaboutgod](https://www.instagram.com/thisisaplayaboutgod/)
-* **Show Website:** [aimeedvr.github.io/aimee.dastin.playwriting/](https://aimeedvr.github.io/thisisaplayaboutgod/)
+* **Show Website:** [aimeedvr.github.io/thisisaplayaboutgod/](https://aimeedvr.github.io/thisisaplayaboutgod/)
 * **Merch Store:** [bonfire.com/store/this-is-a-play-about-god/](https://www.bonfire.com/store/this-is-a-play-about-god/)
 * **Press Release:** [Press Release (PDF / Google Doc)](https://docs.google.com/document/d/14tDbDW79RivWRF-ljPn_PH9LDKK9vrzIpvmMil3InTc/edit?usp=sharing)
