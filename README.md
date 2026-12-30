@@ -1,6 +1,6 @@
 # Case Study: Building `@thisisaplayaboutgod` From Zero to a Sold-Out Fringe Run
 
-**Role:** Founder, Playwright, Producer & Content Strategist (Pebble & Pen Productions)  
+**Role:** Founder, Playwright, Producer & Content Strategist 
 **Platform:** Instagram (`@thisisaplayaboutgod`) + Press & Merch Ecosystem  
 **Timeline:** Spring–July 2026 (District Fringe Festival run: July 10–26, 2026, UDC Campus, Washington, D.C.)  
 **Outcome:** Sold-out festival run · Critic recommendation from *City Cast DC* · Complete brand, social, and press kit built solo
