@@ -36,7 +36,7 @@ Instead of posting generic "come see our play" flyers, I treated the Instagram a
 * **Why it worked:** Visual hierarchy—badge, star rating, and one-line verdict communicates credibility in under two seconds on a mobile feed.
 
 ### Asset 2: Multi-Outlet Press Coverage (*City Cast DC* & *BroadwayWorld*)
-![City Cast DC Recommended](/15.png 10.png)
+![City Cast DC Recommended](images/15.png10.png)
 ![BroadwayWorld Review Quotes](images/broadwayworld-quotes.png)
 * **Format:** Side-by-side editorial pull-quote cards
 * **The Hook:** Repackaged earned media from two distinct outlets—*City Cast DC Recommended* and three sharp *BroadwayWorld* pull-quotes—into clean, zero-clutter black-background graphics.
