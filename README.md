@@ -1,6 +1,6 @@
 # Case Study: Building `@thisisaplayaboutgod` From Zero to a Sold-Out Fringe Run
 
-**Role:** Founder, Playwright, Producer & Content Strategist (Pebble & Pen Productions)  
+**Role:** Founder, Playwright, Producer, & Content Strategist
 **Platform:** Instagram (`@thisisaplayaboutgod`) + Press & Merch Ecosystem  
 **Timeline:** Spring–July 2026 (District Fringe Festival run: July 10–26, 2026, UDC Campus, Washington, D.C.)  
 **Outcome:** Sold-out performances · *DCTA Best of Fringe 2026* (4.5 stars) · *City Cast DC* Recommended · *BroadwayWorld* review coverage · Complete brand, social, and press kit built solo
@@ -20,7 +20,7 @@
 ## 2. Strategy & Visual Identity
 Instead of posting generic "come see our play" flyers, I treated the Instagram account like an editorial brand:
 
-* **Formal Brand System:** Built a 3-page Canva style guide (`THIS IS A PLAY ABOUT GOD STYLE GUIDE`) before launching the social rollout, locking in the high-contrast black, teal, pink, and yellow palette, typography, and layout rules so every carousel, poster, playbill, and merch item felt instantly recognizable on a phone screen.
+* **Formal Brand System:** Built a Canva style guide (`THIS IS A PLAY ABOUT GOD STYLE GUIDE`) before launching the social rollout, locking in the high-contrast black, teal, pink, and yellow palette, typography, and layout rules so every carousel, poster, and playbill, felt instantly recognizable on a phone screen.
 * **Data-Forward & Press-Native Formats:** Converted real-time ticket availability into color-coded status cards and packaged press pulls from *DC Theater Arts*, *City Cast DC*, and *BroadwayWorld* into clean, repostable social proof graphics.
 * **Repeatable Templates:** Created modular character cards and quote-card layouts that kept the visual voice consistent while allowing fast turnaround throughout the festival run.
 * **Multi-Channel Funnel:** Connected the Instagram bio and story links directly to the festival ticketing page, a custom Bonfire merch store (`https://www.bonfire.com/store/this-is-a-play-about-god/`), and the production's fundraising campaign.
@@ -33,7 +33,7 @@ Instead of posting generic "come see our play" flyers, I treated the Instagram a
 ![DCTA Best of Fringe 2026 — 4.5 Stars](images/dcta-best-of-fringe.png)
 * **Format:** High-contrast static graphic & review carousel
 * **The Hook:** Paired the official *DCTA Best of Fringe 2026* seal, a 4.5-star rating graphic, and a punchy pull-quote (*"A REALLY GREAT PLAY"*) directly above production photography.
-* **Why it worked:** Visual hierarchy—badge, star rating, and one-line verdict—communicates credibility in under two seconds on a mobile feed.
+* **Why it worked:** Visual hierarchy—badge, star rating, and one-line verdict communicates credibility in under two seconds on a mobile feed.
 
 ### Asset 2: Multi-Outlet Press Coverage (*City Cast DC* & *BroadwayWorld*)
 ![City Cast DC Recommended](images/city-cast-dc-recommended.png)
@@ -64,19 +64,19 @@ Instead of posting generic "come see our play" flyers, I treated the Instagram a
 ### Asset 6: Repeatable Template System (Style Guide & Character Cards)
 ![THIS IS A PLAY ABOUT GOD Style Guide](images/tiapag-style-guide.png)
 ![Character Card Series](images/character-cards-strip.png)
-* **Format:** 3-page Canva brand style guide + modular character card series (`MACKENZIE`, `KAYLA`, `FERN`, `OLIVE`)
+* **Format:** Canva brand style guide + modular character card series (`MACKENZIE`, `KAYLA`, `FERN`, `OLIVE`)
 * **The Hook:** Documented the campaign's color palette and typography, then deployed a magazine-cover character template across the ensemble.
 * **Why it worked:** Turned branding into a scalable system, ensuring every new cast spotlight, press quote, or ticket update stayed cohesive and quick to produce.
 
 ---
 
 ## 4. Earned Media & Press
-Alongside social, I drafted and distributed the production's press release and media pitch materials, translating the play's themes and festival hook into a concise, reporter-friendly angle. That outreach helped secure critic attention across multiple outlets—earning *DCTA Best of Fringe 2026* (4.5 stars), a *City Cast DC* recommendation, and *BroadwayWorld* review coverage—which I then repackaged back into the social feed to drive late-run ticket sales.
+Alongside social, I drafted and distributed the production's press release and media pitch materials, translating the play's themes and festival hook into a concise, reporter-friendly angle. That outreach helped secure critic attention across multiple outlets, earning *DCTA Best of Fringe 2026* (4.5 stars), a *City Cast DC* recommendation, and *BroadwayWorld* review coverage, which I then repackaged back into the social feed to drive late-run ticket sales.
 
 ---
 
 ## 5. Results & Takeaways
-* **Sold-Out Momentum:** Converted social awareness, live inventory graphics, and press coverage into sold-out performances at the District Fringe Festival.
+* **Sold-Out Momentum:** Converted social awareness, live inventory graphics, and press coverage into sold-out performances at the District Fringe Festival. This was the only show of the festival to sell out its run.
 * **Multi-Outlet Earned Press:** Earned *DCTA Best of Fringe 2026* (4.5 stars), *City Cast DC Recommended*, and *BroadwayWorld* pull-quotes as an independent, self-produced show.
 * **Full-Stack Execution:** Managed branding, copywriting, graphics, social scheduling, press outreach, and merch coordination alongside producing the show itself.
 
