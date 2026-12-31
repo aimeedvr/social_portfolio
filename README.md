@@ -1,3 +1,5 @@
+[← Back to Full Portfolio](https://aimeedvr.github.io/Data-Journalism-Portfolio/)
+
 # Case Study: Building `@thisisaplayaboutgod` From Zero to a Sold-Out Fringe Run
 
 **Role:** Founder, Playwright, Producer, & Content Strategist
